@@ -72,7 +72,7 @@ What I focus on:
 
 <table>
   <tr>
-    <td>
+    <td width="900">
       <h3>Executive Software Developer</h3>
       <b>Athulya Senior Care</b> · Chennai, Tamil Nadu<br />
       <code>January 2026 – Present</code>
@@ -91,7 +91,7 @@ What I focus on:
 
 <table>
   <tr>
-    <td>
+    <td width="900">
       <h3>Intern Software Developer</h3>
       <b>Athulya Senior Care</b> · Chennai, Tamil Nadu<br />
       <code>June 2025 – December 2025</code>
