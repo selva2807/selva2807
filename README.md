@@ -66,7 +66,7 @@ What I focus on:
 <div align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/journey-mobile.svg" />
-  <img src="./assets/journey.svg" width="100%" alt="Career timeline: Intern Software Developer from June 2025, Executive Software Developer from January 2026, now building the NextGen AL platform with Java Spring and React." />
+  <img src="./assets/journey.svg" width="100%" alt="Career timeline at Athulya Senior Care: Intern Software Developer from June 2025 to December 2025, then Executive Software Developer from January 2026 to present." />
 </picture>
 </div>
 

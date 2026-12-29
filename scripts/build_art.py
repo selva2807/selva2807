@@ -127,13 +127,11 @@ def hero_mobile():
 
 
 JOURNEY = [
-    ("JUN 2025", "Intern Software Developer", "Laravel + MySQL"),
-    ("JAN 2026", "Executive Software Developer", "Athulya Senior Care"),
-    ("NOW", "NextGen AL platform", "Java Spring + React"),
+    ("JUN 2025 - DEC 2025", "Intern Software Developer", "Athulya Senior Care"),
+    ("JAN 2026 - PRESENT", "Executive Software Developer", "Athulya Senior Care"),
 ]
 JOURNEY_ALT = (
-    "Career timeline: Intern Software Developer from June 2025, Executive Software Developer "
-    "from January 2026, now building the NextGen AL platform with Java Spring and React."
+    "Career timeline at Athulya Senior Care: Intern Software Developer from June 2025 to December 2025, then Executive Software Developer from January 2026 to present."
 )
 
 
@@ -150,10 +148,10 @@ def node(x, y, live):
 def journey():
     w, h = 880, 160
     body = [f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="14" fill="{CARD}" stroke="{BORDER}"/>',
-            f'<path d="M150 52H730" stroke="{BLUE}" stroke-width="3"/>']
+            f'<path d="M220 52H660" stroke="{BLUE}" stroke-width="3"/>']
     for i, (when, role, detail) in enumerate(JOURNEY):
-        x = 150 + i * 290
-        body.append(node(x, 52, i == 2))
+        x = 220 + i * 440
+        body.append(node(x, 52, i == 1))
         body.append(text(x, 93, when, 13, CYAN, 700, MONO, anchor="middle", spacing=2))
         body.append(text(x, 118, role, 17, INK, 600, anchor="middle"))
         body.append(text(x, 140, detail, 14, MUTED, anchor="middle"))
@@ -161,12 +159,12 @@ def journey():
 
 
 def journey_mobile():
-    w, h = 420, 290
+    w, h = 420, 200
     body = [f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="14" fill="{CARD}" stroke="{BORDER}"/>',
-            f'<path d="M36 48V228" stroke="{BLUE}" stroke-width="3"/>']
+            f'<path d="M36 48V138" stroke="{BLUE}" stroke-width="3"/>']
     for i, (when, role, detail) in enumerate(JOURNEY):
         y = 48 + i * 90
-        body.append(node(36, y, i == 2))
+        body.append(node(36, y, i == 1))
         body.append(text(68, y - 8, when, 13, CYAN, 700, MONO, spacing=2))
         body.append(text(68, y + 17, role, 19, INK, 600))
         body.append(text(68, y + 40, detail, 16, MUTED))
