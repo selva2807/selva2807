@@ -1,7 +1,6 @@
 <!--
   Maintenance
   - Hero, timeline and project cards: edit scripts/build_art.py, then run it.
-  - Stats cards and snake: refreshed daily by .github/workflows/profile-assets.yml.
 -->
 
 <div align="center">
@@ -16,7 +15,6 @@
 <a href="https://selva2807.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio website" /></a>
 <a href="https://www.linkedin.com/in/selva-n"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge" alt="LinkedIn profile" /></a>
 <a href="mailto:selvaebi143@gmail.com"><img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Send an email" /></a>
-<a href="https://github.com/selva-official?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0b1220?style=for-the-badge&logo=github&logoColor=e6edf7" alt="GitHub repositories" /></a>
 
 </div>
 
@@ -112,11 +110,11 @@ What I focus on:
 <img src="./assets/card-nextgen.svg" width="400" alt="NextGen AL Management System, in progress: next-generation assisted living platform with a Java Spring backend and React frontend in separate repositories. Private." />
 <img src="./assets/card-assisted-living.svg" width="400" alt="Assisted Living Management System: admissions, care planning, medication, staff operations and reporting, with automated engagement reports and invoicing. Laravel, PHP, MySQL, jQuery. Private." />
 <img src="./assets/card-home-care.svg" width="400" alt="Home Care Management System: leads, services, billing, operations and revenue tracking, with dashboards for revenue, invoices and service analytics. Laravel, PHP, MySQL, jQuery. Private." />
-<a href="https://github.com/selva-official/Portfolio"><img src="./assets/card-portfolio.svg" width="400" alt="Developer Portfolio: responsive site with light and dark themes, animated sections and an interactive terminal. HTML, CSS, JavaScript. Opens the repository." /></a>
+<a href="https://selva2807.netlify.app"><img src="./assets/card-portfolio.svg" width="400" alt="Developer Portfolio: responsive site with light and dark themes, animated sections and an interactive terminal. HTML, CSS, JavaScript. Opens the live site." /></a>
 
 </div>
 
-**Developer Portfolio:** [Live site](https://selva2807.netlify.app) · [Source code](https://github.com/selva-official/Portfolio)
+**Developer Portfolio:** [Live site](https://selva2807.netlify.app)
 
 <details>
   <summary><b>Preview the portfolio website</b></summary>
@@ -125,28 +123,6 @@ What I focus on:
 </details>
 
 <sub>The three care-management systems are internal company software, so their source code is not public.</sub>
-
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-## GitHub activity
-
-<div align="center">
-
-<sub>Public activity from my development account, <a href="https://github.com/selva-official">@selva-official</a>.</sub>
-<br /><br />
-
-<img src="./assets/generated/stats.svg" width="400" alt="GitHub contributions, commits, active days and public repositories over the last 12 months" />
-<img src="./assets/generated/streak.svg" width="400" alt="Current streak, longest streak and best day over the last 12 months" />
-
-<img src="./assets/generated/languages.svg" width="400" alt="Most used languages in public repositories" />
-
-<img src="./assets/generated/activity.svg" width="100%" alt="Weekly contribution activity graph for the last 12 months" />
-
-<img src="./assets/generated/snake.svg" width="100%" alt="Contribution calendar animated as a snake game" />
-
-<sub>Refreshed daily from public GitHub data. Company work lives in private repositories.</sub>
-
-</div>
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
@@ -184,7 +160,7 @@ What I focus on:
   </tr>
   <tr>
     <td><b>GitHub</b></td>
-    <td><a href="https://github.com/selva2807">github.com/selva2807</a> · projects on <a href="https://github.com/selva-official">selva-official</a></td>
+    <td><a href="https://github.com/selva2807">github.com/selva2807</a></td>
   </tr>
   <tr>
     <td><b>Email</b></td>

@@ -183,7 +183,7 @@ PROJECTS = [
      ["Laravel", "PHP", "MySQL", "jQuery"], "Athulya Senior Care  |  private"),
     ("card-portfolio.svg", "Developer Portfolio", "Personal website", "LIVE",
      ["Responsive site with light and dark", "themes, animated sections and an", "interactive terminal."],
-     ["HTML", "CSS", "JavaScript"], "Open source  |  selva2807.netlify.app"),
+     ["HTML", "CSS", "JavaScript"], "Live  |  selva2807.netlify.app"),
 ]
 
 

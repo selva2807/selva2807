@@ -1,4 +1,4 @@
-"""Colours, fonts and SVG helpers shared by the artwork and stats generators."""
+"""Colours, fonts and SVG helpers used by the artwork generator."""
 from xml.sax.saxutils import escape, quoteattr
 
 CARD = "#0b1220"
