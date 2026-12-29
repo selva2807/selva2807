@@ -26,12 +26,12 @@ jobs:
       - name: Draw stats cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_stats.py selva-official
+        run: python3 scripts/generate_stats.py selva2807
 
       - name: Draw contribution snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: selva-official
+          github_user_name: selva2807
           outputs: |
             assets/generated/snake.svg?color_snake=#22d3ee&color_dots=#111a2e,#0c4a6e,#0369a1,#0ea5e9,#22d3ee
 
